@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EL → ED Umstieg · Beckhoff-Stückliste auf ED-Klemmen umstellen</title>
+<meta name="description" content="Stückliste laden, Beckhoff-EtherCAT-Klemmen finden, passende Klemmen der ED-Serie vorschlagen lassen – mit Erklärung zum Umstieg und Preisvergleich. Läuft im Browser.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/OpenSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=1">
+<link rel="stylesheet" href="styles.css?v=1">
+<script src="vendor/exceljs.min.js" defer></script>
+<script type="module" src="js/main.js?v=1"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="18" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="18" rx="1.5" class="brand-new"/><path d="M10.5 12h3m-1.5-1.5 1.5 1.5-1.5 1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      EL → ED Umstieg
+    </a>
+    <nav class="t-c"><a href="https://github.com/CptCool/Beckhoff-to-ed-terminals" rel="noopener">GitHub</a> · <a href="impressum.html">Impressum &amp; Datenschutz</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1 class="t-a">Beckhoff-Stückliste auf ED-Klemmen umstellen</h1>
+    <p>Stückliste als Excel, CSV oder PDF laden. Das Tool findet alle Beckhoff-EtherCAT-Klemmen, schlägt die passende Klemme der ED-Serie vor und erklärt, worauf du beim Umstieg achten musst. Preise kannst du selbst eintragen oder als Liste laden.</p>
+    <p class="t-c muted">Deine Dateien werden nur in deinem Browser verarbeitet. Nur wenn du die optionale KI-Auswertung nutzt, gehen sie mit deinem eigenen API-Key direkt an Anthropic.</p>
+  </section>
+
+  <section class="card" id="load">
+    <h2>1 · Stückliste laden</h2>
+    <label class="drop" id="drop">
+      <input type="file" id="file" multiple accept=".xlsx,.xlsm,.csv,.txt,.pdf,.png,.jpg,.jpeg,.webp">
+      <span>Dateien hierher ziehen oder <u>auswählen</u></span>
+      <span class="t-c muted">.xlsx · .csv · PDF-Stückliste mit Text (z. B. EPLAN-Export) · Scans, Bilder und Stromlaufpläne über die KI</span>
+    </label>
+    <div class="row">
+      <button id="sample" class="btn ghost" type="button">Beispiel laden</button>
+      <button id="reset" class="btn ghost" type="button" hidden>Alles zurücksetzen</button>
+    </div>
+    <ul id="files" class="files t-c"></ul>
+  </section>
+
+  <details class="card" id="ai">
+    <summary><h2>KI-Auswertung (optional, mit eigenem API-Key)</h2></summary>
+    <p>Für gescannte PDFs, Bilder, Stromlaufpläne und Klemmen, die noch nicht in der Zuordnungstabelle stehen. Abgerechnet wird über deinen eigenen Zugang zur Claude API (<a href="https://platform.claude.com/" target="_blank" rel="noopener">platform.claude.com</a>), nicht über diese Seite.</p>
+    <div class="grid2">
+      <label>API-Key<input type="password" id="apiKey" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
+      <label>Modell<select id="model"></select></label>
+    </div>
+    <label class="check"><input type="checkbox" id="rememberKey"> Key merken, bis dieser Tab geschlossen wird</label>
+    <p class="t-c muted">Der Key geht nur an api.anthropic.com. Ohne Haken wird er nirgends gespeichert. Tipp: für dieses Tool einen eigenen Key mit niedrigem Ausgabelimit anlegen.</p>
+    <p id="aiStatus" class="t-c" role="status"></p>
+  </details>
+
+  <section id="result" hidden>
+    <h2>2 · Ergebnis</h2>
+    <div class="stats" id="stats"></div>
+    <div class="actions">
+      <button id="exportBtn" class="btn primary" type="button">Excel exportieren</button>
+      <button id="research" class="btn" type="button" hidden></button>
+      <label class="btn ghost">Preisliste laden<input type="file" id="priceFile" accept=".xlsx,.csv" hidden></label>
+      <button id="clearPrices" class="btn ghost" type="button">Preise löschen</button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="sum">Summenstückliste</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="use">Verwendungsstückliste</button>
+    </div>
+    <div class="tablewrap" id="tab-sum"></div>
+    <div class="tablewrap" id="tab-use" hidden></div>
+    <p class="t-c muted">Preise sind deine Eingaben (z. B. aus deinem Angebot), keine Listenpreise von Beckhoff. Sie bleiben nur in diesem Browser. Preisliste: Tabelle mit Spalten „Typ“ und „Preis“; ED-Typen werden automatisch der ED-Spalte zugeordnet.</p>
+  </section>
+</main>
+
+<footer class="wrap foot t-c muted">
+  <p><strong>Kein offizielles Beckhoff-Tool.</strong> Vorschläge ohne Gewähr – vor dem Umstieg Datenblätter, Lieferstatus und Verdrahtung prüfen. Beckhoff®, TwinCAT® und EtherCAT® sind eingetragene Marken der Beckhoff Automation GmbH bzw. von ihr lizenziert.</p>
+  <p>Stand der Zuordnung: <span id="stand">–</span> · <a href="https://github.com/CptCool/Beckhoff-to-ed-terminals" rel="noopener">Quellcode &amp; Zuordnungstabelle</a> · <a href="impressum.html">Impressum &amp; Datenschutz</a></p>
+</footer>
+
+</body>
+</html>

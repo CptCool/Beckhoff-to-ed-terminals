@@ -1,0 +1,8 @@
+.git
+.github
+*.md
+docker-compose*.yml
+deploy
+dev
+tools
+.DS_Store

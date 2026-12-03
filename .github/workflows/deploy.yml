@@ -1,0 +1,45 @@
+# Redeploys the VPS after every push to main.
+# Needs repository secrets (Settings -> Secrets and variables -> Actions):
+#   VPS_HOST         IP or host name of the VPS
+#   VPS_SSH_KEY      private key whose public key is in the VPS's authorized_keys
+#   VPS_USER         optional, default root
+#   VPS_KNOWN_HOSTS  optional, output of `ssh-keyscan -H <host>`; recommended
+# Without VPS_SSH_KEY the job is skipped, so forks and the first push do not fail.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check secrets
+        id: check
+        env:
+          KEY: ${{ secrets.VPS_SSH_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::notice::VPS_SSH_KEY ist nicht gesetzt – Deploy übersprungen."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Redeploy on VPS
+        if: steps.check.outputs.skip != 'true'
+        env:
+          KEY: ${{ secrets.VPS_SSH_KEY }}
+          HOST: ${{ secrets.VPS_HOST }}
+          SSH_USER: ${{ secrets.VPS_USER || 'root' }}
+          KNOWN: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          if [ -n "$KNOWN" ]; then printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts; else ssh-keyscan -H "$HOST" >> ~/.ssh/known_hosts; fi
+          ssh -i ~/.ssh/id_deploy -o BatchMode=yes "$SSH_USER@$HOST" /docker/beckhoff-ed/update.sh

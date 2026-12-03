@@ -1,0 +1,642 @@
+{
+ "stand": "2026-12-03",
+ "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/",
+ "eintraege": [
+  {
+   "el": [
+    "EL1004"
+   ],
+   "ed": "ED1004",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (4 DI, 3 ms), Push-in statt Direktstecktechnik.",
+   "quelle": "https://www.beckhoff.com/ed1004"
+  },
+  {
+   "el": [
+    "EL1002"
+   ],
+   "ed": "ED1004",
+   "art": "alternativ",
+   "erklaerung": "Die ED-Serie hat keinen 2-Kanal-Eingang; ED1004 hat 4 Kanäle.",
+   "quelle": "https://www.beckhoff.com/ed1004"
+  },
+  {
+   "el": [
+    "EL1008"
+   ],
+   "ed": "ED1008",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DI, 3 ms, 1-Leiter), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1008"
+  },
+  {
+   "el": [
+    "EL1104"
+   ],
+   "ed": "ED1104",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (4 DI, 3 ms, mit Sensorversorgung), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1104"
+  },
+  {
+   "el": [
+    "EL1804"
+   ],
+   "ed": "ED1104",
+   "art": "alternativ",
+   "erklaerung": "ED1104 kann 2-/3-Leiter, hat aber nicht wie EL1804 je Kanal eigene +24 V/0 V-Klemmstellen → Sensorversorgung ggf. über ED9184/ED9189 verteilen. Sofort lieferbare Alternative: ED1808 (8 DI, 2-Leiter) plus ED9189 für 0 V.",
+   "quelle": "https://www.beckhoff.com/ed1104"
+  },
+  {
+   "el": [
+    "EL1808"
+   ],
+   "ed": "ED1808",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DI, 3 ms, 2-Leiter), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1808"
+  },
+  {
+   "el": [
+    "EL1809"
+   ],
+   "ed": "ED1809",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 DI, 3 ms), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1809"
+  },
+  {
+   "el": [
+    "EL1819"
+   ],
+   "ed": "ED1819",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 DI, 10 µs), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1819"
+  },
+  {
+   "el": [
+    "EL1859"
+   ],
+   "ed": "ED1859",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DI + 8 DO), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1859"
+  },
+  {
+   "el": [
+    "EL1889"
+   ],
+   "ed": "ED1889",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 DI, masseschaltend), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed1889"
+  },
+  {
+   "el": [
+    "EL1012",
+    "EL1014",
+    "EL1018"
+   ],
+   "ed": "ED1819",
+   "art": "alternativ",
+   "erklaerung": "Schnelle Eingänge (10 µs) gibt es in der ED-Serie nur 16-kanalig (ED1819).",
+   "quelle": "https://www.beckhoff.com/ed1819"
+  },
+  {
+   "el": [
+    "EL1502",
+    "EL1512"
+   ],
+   "ed": "ED1504",
+   "art": "alternativ",
+   "erklaerung": "ED1504 ist ein 4-Kanal-Zähler bis 100 kHz – Zählrichtung, Setzen und Ausgänge gegen den EL15xx-Typ prüfen.",
+   "quelle": "https://www.beckhoff.com/ed1504"
+  },
+  {
+   "el": [
+    "EL2004"
+   ],
+   "ed": "ED2004",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (4 DO, 0,5 A), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2004"
+  },
+  {
+   "el": [
+    "EL2002"
+   ],
+   "ed": "ED2004",
+   "art": "alternativ",
+   "erklaerung": "Die ED-Serie hat keinen 2-Kanal-Ausgang mit 0,5 A; ED2004 hat 4 Kanäle.",
+   "quelle": "https://www.beckhoff.com/ed2004"
+  },
+  {
+   "el": [
+    "EL2008"
+   ],
+   "ed": "ED2008",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DO, 0,5 A), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2008"
+  },
+  {
+   "el": [
+    "EL2808"
+   ],
+   "ed": "ED2808",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DO, 0,5 A, 2-Leiter), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2808"
+  },
+  {
+   "el": [
+    "EL2809"
+   ],
+   "ed": "ED2809",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 DO, 0,5 A), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2809"
+  },
+  {
+   "el": [
+    "EL2889"
+   ],
+   "ed": "ED2889",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 DO, masseschaltend), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2889"
+  },
+  {
+   "el": [
+    "EL2032"
+   ],
+   "ed": "ED2032",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (2 DO, 2 A, Diagnose), Push-in. EL2032 ist laut Beckhoff-Infosys \"last time buy\".",
+   "quelle": "https://www.beckhoff.com/ed2032"
+  },
+  {
+   "el": [
+    "EL2034"
+   ],
+   "ed": "ED2034",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (4 DO, 2 A, Diagnose), Push-in. EL2034 ist laut Beckhoff-Infosys \"last time buy\".",
+   "quelle": "https://www.beckhoff.com/ed2034"
+  },
+  {
+   "el": [
+    "EL2022"
+   ],
+   "ed": "ED2032",
+   "art": "alternativ",
+   "erklaerung": "2-A-Ausgänge gibt es in der ED-Serie nur mit Kanaldiagnose (ED2032).",
+   "quelle": "https://www.beckhoff.com/ed2032"
+  },
+  {
+   "el": [
+    "EL2024"
+   ],
+   "ed": "ED2034",
+   "art": "alternativ",
+   "erklaerung": "2-A-Ausgänge gibt es in der ED-Serie nur mit Kanaldiagnose (ED2034).",
+   "quelle": "https://www.beckhoff.com/ed2034"
+  },
+  {
+   "el": [
+    "EL2828"
+   ],
+   "ed": "ED2828",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 DO, 2 A), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed2828"
+  },
+  {
+   "el": [
+    "EL2502"
+   ],
+   "ed": "ED2504",
+   "art": "alternativ",
+   "erklaerung": "ED2504 hat 4 PWM-Kanäle (5…24 V DC, 1,5 A) – Frequenzbereich und Betriebsarten gegen EL2502 prüfen.",
+   "quelle": "https://www.beckhoff.com/ed2504"
+  },
+  {
+   "el": [
+    "EL2602",
+    "EL2612",
+    "EL2622",
+    "EL2622-0010",
+    "EL2624",
+    "EL2634",
+    "EL2652"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Die ED-Serie hat keine Relaisausgänge. EL-Typ beibehalten; EL und ED lassen sich im selben Strang mischen.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EL3001",
+    "EL3011",
+    "EL3021",
+    "EL3041",
+    "EL3051",
+    "EL3061"
+   ],
+   "ed": "ED3072",
+   "art": "alternativ",
+   "erklaerung": "Die ED-Serie hat keinen 1-Kanal-Analogeingang; ED3072 hat 2 Kanäle. ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed3072"
+  },
+  {
+   "el": [
+    "EL3002",
+    "EL3012",
+    "EL3022",
+    "EL3042",
+    "EL3052",
+    "EL3062"
+   ],
+   "ed": "ED3072",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed3072"
+  },
+  {
+   "el": [
+    "EL3004",
+    "EL3014",
+    "EL3024",
+    "EL3044",
+    "EL3054",
+    "EL3064"
+   ],
+   "ed": "ED3074",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed3074"
+  },
+  {
+   "el": [
+    "EL3008",
+    "EL3018",
+    "EL3028",
+    "EL3048",
+    "EL3058",
+    "EL3068"
+   ],
+   "ed": "ED3078",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed3078"
+  },
+  {
+   "el": [
+    "EL3102",
+    "EL3112",
+    "EL3122",
+    "EL3142",
+    "EL3152",
+    "EL3162"
+   ],
+   "ed": "ED3172",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren. Für 16-Bit-/Differenzeingänge ED3172 (20 ksps) statt ED3072 (single-ended) prüfen.",
+   "quelle": "https://www.beckhoff.com/ed3172"
+  },
+  {
+   "el": [
+    "EL3104",
+    "EL3114",
+    "EL3124",
+    "EL3144",
+    "EL3154",
+    "EL3164",
+    "EL3174"
+   ],
+   "ed": "ED3174",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogeingänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Messbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren. Für 16-Bit-/Differenzeingänge ED3174 (20 ksps) statt ED3074 (single-ended) prüfen.",
+   "quelle": "https://www.beckhoff.com/ed3174"
+  },
+  {
+   "el": [
+    "EL3201",
+    "EL3202",
+    "EL3204",
+    "EL3214",
+    "EL3311",
+    "EL3312",
+    "EL3314",
+    "EL3318"
+   ],
+   "ed": "ED3274",
+   "art": "alternativ",
+   "erklaerung": "ED3274 ist eine 4-Kanal-Multifunktionsklemme für Widerstandsthermometer und Thermoelemente: Sensortyp, Anschlussart (2-/3-/4-Leiter) und Kanalanzahl prüfen.",
+   "quelle": "https://www.beckhoff.com/ed3274"
+  },
+  {
+   "el": [
+    "EL3351",
+    "EL3356",
+    "EL3356-0010"
+   ],
+   "ed": "ED3361-0100",
+   "art": "alternativ",
+   "erklaerung": "ED3361-0100: 1-Kanal-DMS, 24 Bit, 5/10 V Sensorversorgung. Variante mit 1 DI/1 DO: ED3361. Brückenart, Messrate und Filter gegen den EL335x-Typ prüfen.",
+   "quelle": "https://www.beckhoff.com/ed3361-0100"
+  },
+  {
+   "el": [
+    "EL4001",
+    "EL4011",
+    "EL4021",
+    "EL4031"
+   ],
+   "ed": "ED4072",
+   "art": "alternativ",
+   "erklaerung": "Die ED-Serie hat keinen 1-Kanal-Analogausgang; ED4072 hat 2 Kanäle. ED-Analogausgänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Ausgangsbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed4072"
+  },
+  {
+   "el": [
+    "EL4002",
+    "EL4012",
+    "EL4022",
+    "EL4032",
+    "EL4102",
+    "EL4112",
+    "EL4122",
+    "EL4132"
+   ],
+   "ed": "ED4072",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogausgänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Ausgangsbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren. Für schnellere Ausgabe ED4172 (10 ksps).",
+   "quelle": "https://www.beckhoff.com/ed4072"
+  },
+  {
+   "el": [
+    "EL4004",
+    "EL4014",
+    "EL4024",
+    "EL4034",
+    "EL4104",
+    "EL4134"
+   ],
+   "ed": "ED4074",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogausgänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Ausgangsbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren. Für schnellere Ausgabe ED4174 (10 ksps).",
+   "quelle": "https://www.beckhoff.com/ed4074"
+  },
+  {
+   "el": [
+    "EL4008",
+    "EL4018",
+    "EL4028",
+    "EL4038"
+   ],
+   "ed": "ED4078",
+   "art": "alternativ",
+   "erklaerung": "ED-Analogausgänge sind kombinierte ±10 V/±20 mA-Klemmen mit 16 Bit; den Ausgangsbereich (z. B. 0…10 V oder 4…20 mA) in TwinCAT parametrieren.",
+   "quelle": "https://www.beckhoff.com/ed4078"
+  },
+  {
+   "el": [
+    "EL5002"
+   ],
+   "ed": "ED5002",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (2 × SSI), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed5002"
+  },
+  {
+   "el": [
+    "EL5001"
+   ],
+   "ed": "ED5002",
+   "art": "alternativ",
+   "erklaerung": "Die ED-Serie hat keinen 1-Kanal-SSI-Eingang; ED5002 hat 2 Kanäle.",
+   "quelle": "https://www.beckhoff.com/ed5002"
+  },
+  {
+   "el": [
+    "EL5101",
+    "EL5102"
+   ],
+   "ed": "ED5112",
+   "art": "alternativ",
+   "erklaerung": "ED5112: 2-Kanal-Inkrementalgeber 5 V DC (RS422/TTL/Open-Collector, 5 MHz) – Geberversorgung, Pegel und Latch-Eingänge gegen den EL510x-Typ prüfen.",
+   "quelle": "https://www.beckhoff.com/ed5112"
+  },
+  {
+   "el": [
+    "EL5151",
+    "EL5152"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Der einzige ED-Inkrementalgeber (ED5112) arbeitet mit 5-V-RS422/TTL, nicht mit 24-V-HTL. EL-Typ beibehalten.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EL6001"
+   ],
+   "ed": "ED6001-0009",
+   "art": "direkt",
+   "erklaerung": "RS232 mit D-Sub wie EL6001. Push-in-Variante mit RS232/422/485: ED6011.",
+   "quelle": "https://www.beckhoff.com/ed6001-0009"
+  },
+  {
+   "el": [
+    "EL6002"
+   ],
+   "ed": "ED6002-0009",
+   "art": "direkt",
+   "erklaerung": "2 × RS232 mit D-Sub wie EL6002. Push-in-Variante mit RS232/422/485: ED6012.",
+   "quelle": "https://www.beckhoff.com/ed6002-0009"
+  },
+  {
+   "el": [
+    "EL6021"
+   ],
+   "ed": "ED6011",
+   "art": "alternativ",
+   "erklaerung": "ED6011 kann RS232/RS422/RS485 (umschaltbar), Push-in. Mit D-Sub: ED6011-0009.",
+   "quelle": "https://www.beckhoff.com/ed6011"
+  },
+  {
+   "el": [
+    "EL6022"
+   ],
+   "ed": "ED6012",
+   "art": "alternativ",
+   "erklaerung": "ED6012 kann RS232/RS422/RS485 (umschaltbar), Push-in. Mit D-Sub: ED6012-0009.",
+   "quelle": "https://www.beckhoff.com/ed6012"
+  },
+  {
+   "el": [
+    "EL6224"
+   ],
+   "ed": "ED6224",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (IO-Link-Master, 4 Kanäle), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed6224"
+  },
+  {
+   "el": [
+    "EL6781"
+   ],
+   "ed": "ED6781",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (M-Bus-Master), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed6781"
+  },
+  {
+   "el": [
+    "EL6070",
+    "EL6070-0033"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Die ED-Serie hat keine Lizenzschlüssel-Klemme. EL-Typ beibehalten.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EL7031",
+    "EL7037",
+    "EL7041",
+    "EL7047"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Die ED-Serie hat nur ED7062 (Schrittmotor 48 V DC, 3 A); Encoder-Eingang und Vektorregelung sind dort nicht angegeben. Kein gleichwertiger Ersatz – EL-Typ beibehalten.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EL7062"
+   ],
+   "ed": "ED7062",
+   "art": "direkt",
+   "erklaerung": "Gleiche Nummer – Datenblatt vergleichen (48 V DC, 3 A, Push-in).",
+   "quelle": "https://www.beckhoff.com/ed7062"
+  },
+  {
+   "el": [
+    "EL7211-0010"
+   ],
+   "ed": "ED7211-0010",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (Servo 48 V DC, 4,5 A, OCT), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed7211-0010"
+  },
+  {
+   "el": [
+    "EL9100"
+   ],
+   "ed": "ED9100",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (Potenzialeinspeisung 24 V DC), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9100"
+  },
+  {
+   "el": [
+    "EL9110"
+   ],
+   "ed": "ED9110",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (Potenzialeinspeisung mit Diagnose), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9110"
+  },
+  {
+   "el": [
+    "EL9184"
+   ],
+   "ed": "ED9184",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 × 24 V, 8 × 0 V), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9184"
+  },
+  {
+   "el": [
+    "EL9185"
+   ],
+   "ed": "ED9184",
+   "art": "alternativ",
+   "erklaerung": "ED9184 hat 8 × 24 V + 8 × 0 V, ist aber nur bis max. 60 V DC/30 V AC zugelassen. EL9185 ist für Spannungen bis 230 V ausgelegt → Einsatzspannung prüfen.",
+   "quelle": "https://www.beckhoff.com/ed9184"
+  },
+  {
+   "el": [
+    "EL9186"
+   ],
+   "ed": "ED9186",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (8 × 24 V), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9186"
+  },
+  {
+   "el": [
+    "EL9187"
+   ],
+   "ed": "ED9189",
+   "art": "alternativ",
+   "erklaerung": "ED9189 verteilt 0 V mit 16 Klemmstellen – Anzahl prüfen.",
+   "quelle": "https://www.beckhoff.com/ed9189"
+  },
+  {
+   "el": [
+    "EL9188"
+   ],
+   "ed": "ED9188",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 × 24 V), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9188"
+  },
+  {
+   "el": [
+    "EL9189"
+   ],
+   "ed": "ED9189",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (16 × 0 V), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9189"
+  },
+  {
+   "el": [
+    "EL9410"
+   ],
+   "ed": "ED9410",
+   "art": "direkt",
+   "erklaerung": "Gleiche Funktion (E-Bus-Auffrischung 2 A mit Diagnose), Push-in.",
+   "quelle": "https://www.beckhoff.com/ed9410"
+  },
+  {
+   "el": [
+    "EL9505",
+    "EL9508",
+    "EL9510",
+    "EL9512",
+    "EL9515"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Die ED-Serie hat keine Netzteilklemme mit eigener Ausgangsspannung. EL-Typ beibehalten.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EL9011",
+    "EL9012"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Busendkappe/-klemme bleibt; ED- und EL-Klemmen sind mechanisch kompatibel.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  }
+ ]
+}

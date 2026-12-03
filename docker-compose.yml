@@ -1,0 +1,16 @@
+name: beckhoff-ed
+
+services:
+  web:
+    build: .
+    image: beckhoff-ed:latest
+    container_name: beckhoff-ed
+    restart: unless-stopped
+    expose:
+      - "80"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.beckhoff-ed.rule=Host(`beckhoff-ed.drei-e.tech`)"
+      - "traefik.http.routers.beckhoff-ed.entrypoints=websecure"
+      - "traefik.http.routers.beckhoff-ed.tls.certresolver=letsencrypt"
+      - "traefik.http.services.beckhoff-ed.loadbalancer.server.port=80"

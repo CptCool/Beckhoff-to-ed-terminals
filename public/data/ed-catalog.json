@@ -1,0 +1,372 @@
+{
+ "stand": "2026-12-03",
+ "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/",
+ "typen": [
+  {
+   "typ": "ED1004",
+   "beschreibung": "4-Kanal-Digital-Eingang 24 V DC, 3 ms, 1-/2-Leiter, Push-in",
+   "status": "angekündigt (ca. Q4/2026)",
+   "quelle": "https://www.beckhoff.com/ed1004"
+  },
+  {
+   "typ": "ED1104",
+   "beschreibung": "4-Kanal-Digital-Eingang 24 V DC, 3 ms, 2-/3-Leiter, Push-in",
+   "status": "angekündigt (ca. Q1/2027)",
+   "quelle": "https://www.beckhoff.com/ed1104"
+  },
+  {
+   "typ": "ED1008",
+   "beschreibung": "8-Kanal-Digital-Eingang 24 V DC, 3 ms, Push-in",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ed1008"
+  },
+  {
+   "typ": "ED1808",
+   "beschreibung": "8-Kanal-Digital-Eingang 24 V DC, 3 ms, 2-Leiter, Push-in",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ed1808"
+  },
+  {
+   "typ": "ED1809",
+   "beschreibung": "16-Kanal-Digital-Eingang 24 V DC, 3 ms, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1809"
+  },
+  {
+   "typ": "ED1819",
+   "beschreibung": "16-Kanal-Digital-Eingang 24 V DC, 10 µs, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1819"
+  },
+  {
+   "typ": "ED1829",
+   "beschreibung": "16-Kanal-Digital-Eingang 24 V DC, plus-/masseschaltend, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1829"
+  },
+  {
+   "typ": "ED1839",
+   "beschreibung": "16-Kanal-Digital-Eingang 24 V DC, Filter einstellbar, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1839"
+  },
+  {
+   "typ": "ED1837",
+   "beschreibung": "32-Kanal-Digital-Eingang 24 V DC, Filter einstellbar, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1837"
+  },
+  {
+   "typ": "ED1889",
+   "beschreibung": "16-Kanal-Digital-Eingang 24 V DC, masseschaltend, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1889"
+  },
+  {
+   "typ": "ED1897",
+   "beschreibung": "32-Kanal-Digital-Eingang 24 V DC, masseschaltend, Filter einstellbar, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1897"
+  },
+  {
+   "typ": "ED1859",
+   "beschreibung": "8 Digital-Eingänge + 8 Digital-Ausgänge 24 V DC, 0,5 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1859"
+  },
+  {
+   "typ": "ED1504",
+   "beschreibung": "4-Kanal-Zähler 24 V DC, 100 kHz, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed1504"
+  },
+  {
+   "typ": "ED2004",
+   "beschreibung": "4-Kanal-Digital-Ausgang 24 V DC, 0,5 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2004"
+  },
+  {
+   "typ": "ED2008",
+   "beschreibung": "8-Kanal-Digital-Ausgang 24 V DC, 0,5 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2008"
+  },
+  {
+   "typ": "ED2808",
+   "beschreibung": "8-Kanal-Digital-Ausgang 24 V DC, 0,5 A, 2-Leiter, Push-in",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ed2808"
+  },
+  {
+   "typ": "ED2809",
+   "beschreibung": "16-Kanal-Digital-Ausgang 24 V DC, 0,5 A, Push-in",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ed2809"
+  },
+  {
+   "typ": "ED2889",
+   "beschreibung": "16-Kanal-Digital-Ausgang 24 V DC, 0,5 A, masseschaltend, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2889"
+  },
+  {
+   "typ": "ED2807",
+   "beschreibung": "32-Kanal-Digital-Ausgang 24 V DC, 0,5 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2807"
+  },
+  {
+   "typ": "ED2887",
+   "beschreibung": "32-Kanal-Digital-Ausgang 24 V DC, 0,5 A, masseschaltend, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2887"
+  },
+  {
+   "typ": "ED2032",
+   "beschreibung": "2-Kanal-Digital-Ausgang 24 V DC, 2 A, Kanaldiagnose, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2032"
+  },
+  {
+   "typ": "ED2034",
+   "beschreibung": "4-Kanal-Digital-Ausgang 24 V DC, 2 A, Kanaldiagnose, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2034"
+  },
+  {
+   "typ": "ED2828",
+   "beschreibung": "8-Kanal-Digital-Ausgang 24 V DC, 2 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2828"
+  },
+  {
+   "typ": "ED2838",
+   "beschreibung": "8-Kanal-Digital-Ausgang 24 V DC, 2 A, Kanaldiagnose, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2838"
+  },
+  {
+   "typ": "ED2504",
+   "beschreibung": "4-Kanal-PWM-Ausgang 5…24 V DC, 1,5 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed2504"
+  },
+  {
+   "typ": "ED3072",
+   "beschreibung": "2-Kanal-Analog-Eingang ±10 V/±20 mA, single-ended, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3072"
+  },
+  {
+   "typ": "ED3172",
+   "beschreibung": "2-Kanal-Analog-Eingang ±10 V/±20 mA, 16 Bit, 20 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3172"
+  },
+  {
+   "typ": "ED3074",
+   "beschreibung": "4-Kanal-Analog-Eingang ±10 V/±20 mA, single-ended, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3074"
+  },
+  {
+   "typ": "ED3174",
+   "beschreibung": "4-Kanal-Analog-Eingang ±10 V/±20 mA, 16 Bit, 20 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3174"
+  },
+  {
+   "typ": "ED3078",
+   "beschreibung": "8-Kanal-Analog-Eingang ±10 V/±20 mA, single-ended, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3078"
+  },
+  {
+   "typ": "ED3274",
+   "beschreibung": "4-Kanal-Analog-Eingang multifunktional RTD/Thermoelement, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3274"
+  },
+  {
+   "typ": "ED3361",
+   "beschreibung": "1-Kanal-DMS-Auswertung, 24 Bit, 5/10 V Sensorversorgung, 1 DI, 1 DO, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3361"
+  },
+  {
+   "typ": "ED3361-0100",
+   "beschreibung": "1-Kanal-DMS-Auswertung, 24 Bit, 5/10 V Sensorversorgung, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3361-0100"
+  },
+  {
+   "typ": "ED3362",
+   "beschreibung": "2-Kanal-DMS-Auswertung, 24 Bit, 5/10 V Sensorversorgung, 1 DI, 1 DO, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3362"
+  },
+  {
+   "typ": "ED3362-0100",
+   "beschreibung": "2-Kanal-DMS-Auswertung, 24 Bit, 5/10 V Sensorversorgung, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed3362-0100"
+  },
+  {
+   "typ": "ED4072",
+   "beschreibung": "2-Kanal-Analog-Ausgang ±10 V/±20 mA, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed4072"
+  },
+  {
+   "typ": "ED4074",
+   "beschreibung": "4-Kanal-Analog-Ausgang ±10 V/±20 mA, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed4074"
+  },
+  {
+   "typ": "ED4078",
+   "beschreibung": "8-Kanal-Analog-Ausgang ±10 V/±20 mA, 16 Bit, 2 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed4078"
+  },
+  {
+   "typ": "ED4172",
+   "beschreibung": "2-Kanal-Analog-Ausgang ±10 V/±20 mA, 16 Bit, 10 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed4172"
+  },
+  {
+   "typ": "ED4174",
+   "beschreibung": "4-Kanal-Analog-Ausgang ±10 V/±20 mA, 16 Bit, 10 ksps, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed4174"
+  },
+  {
+   "typ": "ED5002",
+   "beschreibung": "2-Kanal-SSI-Geber-Interface, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed5002"
+  },
+  {
+   "typ": "ED5112",
+   "beschreibung": "2-Kanal-Inkremental-Encoder-Interface 5 V DC, RS422/TTL/Open-Collector, 5 MHz, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed5112"
+  },
+  {
+   "typ": "ED6060",
+   "beschreibung": "Systemklemme für die Beckhoff Diagnostics App",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6060"
+  },
+  {
+   "typ": "ED6001-0009",
+   "beschreibung": "1-Kanal-Schnittstelle RS232, D-Sub",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6001-0009"
+  },
+  {
+   "typ": "ED6002-0009",
+   "beschreibung": "2-Kanal-Schnittstelle RS232, D-Sub",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6002-0009"
+  },
+  {
+   "typ": "ED6011",
+   "beschreibung": "1-Kanal-Schnittstelle RS232/RS422/RS485, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6011"
+  },
+  {
+   "typ": "ED6011-0009",
+   "beschreibung": "1-Kanal-Schnittstelle RS232/RS422/RS485, D-Sub",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6011-0009"
+  },
+  {
+   "typ": "ED6012",
+   "beschreibung": "2-Kanal-Schnittstelle RS232/RS422/RS485, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6012"
+  },
+  {
+   "typ": "ED6012-0009",
+   "beschreibung": "2-Kanal-Schnittstelle RS232/RS422/RS485, D-Sub",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6012-0009"
+  },
+  {
+   "typ": "ED6224",
+   "beschreibung": "IO-Link-Master, 4 Kanäle, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6224"
+  },
+  {
+   "typ": "ED6781",
+   "beschreibung": "M-Bus-Master, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed6781"
+  },
+  {
+   "typ": "ED7062",
+   "beschreibung": "Schrittmotorklemme 48 V DC, 3 A, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed7062"
+  },
+  {
+   "typ": "ED7211-0010",
+   "beschreibung": "Servomotorklemme 48 V DC, 4,5 A, One Cable Technology (OCT), Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed7211-0010"
+  },
+  {
+   "typ": "ED9100",
+   "beschreibung": "Potenzialeinspeisung 24 V DC, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9100"
+  },
+  {
+   "typ": "ED9110",
+   "beschreibung": "Potenzialeinspeisung 24 V DC mit Diagnose, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9110"
+  },
+  {
+   "typ": "ED9183",
+   "beschreibung": "Potenzialverteilung 16 × 1 Potenzial, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9183"
+  },
+  {
+   "typ": "ED9184",
+   "beschreibung": "Potenzialverteilung 8 × 24 V DC, 8 × 0 V DC, Push-in (max. 60 V DC/30 V AC)",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ed9184"
+  },
+  {
+   "typ": "ED9186",
+   "beschreibung": "Potenzialverteilung 8 × 24 V DC, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9186"
+  },
+  {
+   "typ": "ED9188",
+   "beschreibung": "Potenzialverteilung 16 × 24 V DC, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9188"
+  },
+  {
+   "typ": "ED9189",
+   "beschreibung": "Potenzialverteilung 16 × 0 V DC, Push-in",
+   "status": "Status prüfen",
+   "quelle": "https://www.beckhoff.com/ed9189"
+  },
+  {
+   "typ": "ED9410",
+   "beschreibung": "E-Bus-Netzteilklemme 2 A mit Diagnose, Push-in",
+   "status": "angekündigt (ca. Q4/2026)",
+   "quelle": "https://www.beckhoff.com/ed9410"
+  }
+ ]
+}

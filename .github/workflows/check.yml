@@ -1,0 +1,16 @@
+# Keeps public/data/*.json in sync with tools/build-data.py and validates the tables.
+name: Check data
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild data and compare
+        run: |
+          python3 tools/build-data.py
+          git diff --exit-code public/data || (echo "::error::public/data ist nicht aktuell – python3 tools/build-data.py ausführen und committen." && exit 1)
