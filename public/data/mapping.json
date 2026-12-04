@@ -637,6 +637,58 @@
    "art": "keins",
    "erklaerung": "Busendkappe/-klemme bleibt; ED- und EL-Klemmen sind mechanisch kompatibel.",
    "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
+  },
+  {
+   "el": [
+    "EK1100"
+   ],
+   "ed": "EC1100",
+   "art": "direkt",
+   "erklaerung": "Koppler der neuen Generation: Push-in statt Federkraft, RJ45 gewinkelt (Kabel direkt in den Kabelkanal, kein großer Biegeradius). E-Bus max. 2 A und Powerkontakte 24 V DC/10 A wie bisher; mehr E-Bus-Strom über ED9410. Breite 40 mm – Platz im Aufbau prüfen. Läuft mit ED- und EL-Klemmen.",
+   "quelle": "https://www.beckhoff.com/ec1100"
+  },
+  {
+   "el": [
+    "EK1100-0008"
+   ],
+   "ed": "EC1100",
+   "art": "alternativ",
+   "erklaerung": "EC1100 hat RJ45-Buchsen (gewinkelt) statt M8 – Netzwerkkabel anpassen.",
+   "quelle": "https://www.beckhoff.com/ec1100"
+  },
+  {
+   "el": [
+    "EK1101"
+   ],
+   "ed": "EC1101",
+   "art": "direkt",
+   "erklaerung": "Koppler mit ID-Schaltern (Hot Connect / Gruppenadressierung), Push-in, RJ45 gewinkelt. Laut Beckhoff-Pressemitteilung vom 24.11.2026 neu vorgestellt – Lieferstatus prüfen.",
+   "quelle": "https://www.beckhoff.com/ec1101"
+  },
+  {
+   "el": [
+    "EK1110"
+   ],
+   "ed": "EC1110",
+   "art": "direkt",
+   "erklaerung": "EtherCAT-Verlängerung am Segmentende, Push-in-Generation mit RJ45 gewinkelt.",
+   "quelle": "https://www.beckhoff.com/ec1110"
+  },
+  {
+   "el": [
+    "EK1122",
+    "EK1122-0008",
+    "EK1121-0010",
+    "EK1521",
+    "EK1521-0010",
+    "EK1561",
+    "EK1501",
+    "EK1501-0010"
+   ],
+   "ed": null,
+   "art": "keins",
+   "erklaerung": "Kein Pendant in der EC-Serie gefunden. EK-Typ beibehalten – er funktioniert mit ED- und EL-Klemmen.",
+   "quelle": "https://www.beckhoff.com/de-de/produkte/i-o/ethercat-klemmen/tabellarische-produktuebersicht/"
   }
  ]
 }

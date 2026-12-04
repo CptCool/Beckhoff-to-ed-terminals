@@ -14,7 +14,7 @@ Live: https://beckhoff-ed.drei-e.tech
 |---|---|
 | `public/` | Statische Web-App (Vanilla JS). Alles läuft im Browser, der Server liefert nur Dateien aus. |
 | `public/data/mapping.json` | Zuordnung EL → ED mit Art (direkt / Alternative / kein Pendant), Erklärung und Quelle |
-| `public/data/ed-catalog.json` | Bekannte ED-Typen mit Kurzbeschreibung und Lieferstatus |
+| `public/data/ed-catalog.json` | Bekannte ED-Klemmen und EC-Koppler mit Kurzbeschreibung und Lieferstatus |
 | `tools/build-data.py` | Erzeugt beide JSON-Dateien aus lesbaren Python-Tabellen. **Hier wird die Zuordnung gepflegt.** |
 | `public/vendor/` | ExcelJS (Excel lesen/schreiben) und pdf.js (PDF-Text) – lokal, ohne CDN |
 | `nginx/`, `Dockerfile`, `docker-compose.yml` | Auslieferung per nginx hinter Traefik |
@@ -33,8 +33,8 @@ Reihenfolge der Regeln (`public/js/match.js`):
 
 1. Eintrag in `mapping.json`
 2. Ergebnis einer KI-Recherche in dieser Sitzung (als „ungeprüft“ markiert)
-3. ED-/EF-Typ → „bereits ED-Serie“
-4. Gleiche Nummer in der ED-Serie (EL1234 → ED1234) → „gleiche Typnummer – Datenblatt vergleichen“
+3. ED-/EF-/EC-Typ → „bereits neue Generation“
+4. Gleiche Nummer in der ED-Serie (EL1234 → ED1234) bzw. bei Kopplern in der EC-Serie (EK1100 → EC1100) → „gleiche Typnummer – Datenblatt vergleichen“
 5. ES-Typ → Regel des EL-Typs, Variante `-00xx` → Regel des Basistyps (jeweils mit Hinweis)
 6. Sonst „nicht in der Zuordnung“ → Button „per KI recherchieren“
 

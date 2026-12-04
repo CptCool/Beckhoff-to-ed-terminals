@@ -376,7 +376,7 @@ async function importPrices(file) {
     const t = findTypes(r[ti] || "")[0];
     const p = parsePrice(r[pi]);
     if (!t || p === null) continue;
-    state.prices[/^E[DF]/.test(t) ? "ed" : "alt"][t] = p;
+    state.prices[/^E[DFC]\d/.test(t) ? "ed" : "alt"][t] = p;
     n++;
   }
   savePrices();

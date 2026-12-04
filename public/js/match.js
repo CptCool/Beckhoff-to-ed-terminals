@@ -1,7 +1,7 @@
 // Type detection and EL -> ED suggestion. No network, no AI: everything comes from data/*.json.
 
 // Longer prefixes first, so that "ELX1052" is not read as "EL..." with a stray X.
-const PREFIX = "ELX|ELM|EPP|EPX|EL|ES|ED|EF|EK|EP|EJ|EQ|ER|EM|KL|KS";
+const PREFIX = "ELX|ELM|EPP|EPX|EL|ES|ED|EF|EC|EK|EP|EJ|EQ|ER|EM|KL|KS";
 const TYPE_RE = new RegExp(`(?:^|[^A-Z0-9])(?:BEC\\.)?((?:${PREFIX})\\d{4}(?:-\\d{4})?)(?![0-9A-Z])`, "gi");
 
 export const ART = {
@@ -9,7 +9,7 @@ export const ART = {
   "gleiche-nummer": "gleiche Typnummer",
   alternativ: "Alternative (Unterschiede beachten)",
   keins: "kein ED-Pendant",
-  "ist-ed": "bereits ED-Serie",
+  "ist-ed": "bereits neue Generation (ED/EC)",
   "nicht-ed": "nicht Teil der ED-Serie",
   "keine-klemme": "keine Klemme",
   unbekannt: "nicht in der Zuordnung",
@@ -83,9 +83,10 @@ export class MappingDb {
     if (this.byEl.has(t)) return this._fromEntry(this.byEl.get(t));
     if (this.ai.has(t)) return this.ai.get(t);
 
-    if (/^E[DF]\d{4}/.test(t)) {
+    if (/^E[DFC]\d{4}/.test(t)) {
       const info = this.edInfo(t);
-      return { ed: t, art: "ist-ed", erklaerung: "Bereits eine Klemme der ED-Serie.", status: info ? info.status : "",
+      return { ed: t, art: "ist-ed", erklaerung: t.startsWith("EC") ? "Bereits ein Koppler der EC-Serie." : "Bereits eine Klemme der ED-Serie.",
+               status: info ? info.status : "",
                edBeschreibung: info ? info.beschreibung : "", quelle: "https://www.beckhoff.com/" + t.toLowerCase() };
     }
 
@@ -116,9 +117,22 @@ export class MappingDb {
         this.overview);
     }
 
+    // couplers: EKxxxx -> ECxxxx with the same number (push-in generation)
+    const k = t.match(/^EK(\d{4})(-\d{4})?$/);
+    if (k) {
+      const ec = "EC" + k[1] + (k[2] || "");
+      if (this.cat.has(ec)) {
+        const info = this.cat.get(ec);
+        return { ed: ec, art: "gleiche-nummer", erklaerung: "Gleiche Nummer in der EC-Koppler-Serie (Push-in) – Datenblatt vergleichen.",
+                 status: info.status, edBeschreibung: info.beschreibung, quelle: info.quelle };
+      }
+      return none("nicht-ed", `Für diesen Koppler ist kein EC-Nachfolger bekannt (Stand ${this.stand}). EK-Koppler funktionieren `
+        + "auch mit ED-Klemmen; ED und EL lassen sich im selben Strang mischen.", this.overview);
+    }
+
     if (isTerminalType(t)) {
-      return none("nicht-ed", "Diese Baureihe (z. B. Koppler, Box-, Ex- oder Messtechnik-Module) gehört nicht zur ED-Serie. "
-        + "ED-Klemmen laufen z. B. am EK1100; ED und EL lassen sich im selben Strang mischen.");
+      return none("nicht-ed", "Diese Baureihe (z. B. Box-, Ex-, Messtechnik- oder Steckmodule) hat kein Pendant in der ED-/EC-Serie. "
+        + "ED und EL lassen sich im selben Strang mischen.");
     }
     return none("keine-klemme", isBeckhoff ? "Keine EtherCAT-Klemme – nicht Teil des Umstiegs." : "");
   }

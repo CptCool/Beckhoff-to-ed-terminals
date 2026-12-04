@@ -17,7 +17,7 @@ def link(t):
     return "https://www.beckhoff.com/" + t.lower()
 
 
-# ---------------------------------------------------------------- ED catalog
+# ---------------------------------------------------------------- ED/EC catalog
 # (type, short description, delivery status as found on beckhoff.com on STAND)
 CATALOG = [
     # ED1xxx digital input
@@ -89,6 +89,10 @@ CATALOG = [
     ("ED9188", "Potenzialverteilung 16 × 24 V DC, Push-in", PRUEFEN),
     ("ED9189", "Potenzialverteilung 16 × 0 V DC, Push-in", PRUEFEN),
     ("ED9410", "E-Bus-Netzteilklemme 2 A mit Diagnose, Push-in", "angekündigt (ca. Q4/2026)"),
+    # EC1xxx couplers (push-in generation of the EK couplers, used for ED and EL terminals)
+    ("EC1100", "EtherCAT-Koppler, 2 × RJ45 gewinkelt, Push-in, E-Bus max. 2 A, Powerkontakte 24 V DC/10 A", LIEFERBAR),
+    ("EC1101", "EtherCAT-Koppler mit ID-Schaltern, 2 × RJ45 gewinkelt, Push-in", "angekündigt (SPS 2026)"),
+    ("EC1110", "EtherCAT-Verlängerung (Endklemme), 1 × RJ45 gewinkelt, Push-in", LIEFERBAR),
 ]
 
 # ---------------------------------------------------------------- EL -> ED
@@ -195,6 +199,18 @@ MAPPING = [
     (["EL9505", "EL9508", "EL9510", "EL9512", "EL9515"], None, "keins",
      "Die ED-Serie hat keine Netzteilklemme mit eigener Ausgangsspannung. EL-Typ beibehalten."),
     (["EL9011", "EL9012"], None, "keins", "Busendkappe/-klemme bleibt; ED- und EL-Klemmen sind mechanisch kompatibel."),
+    # couplers: EK -> EC
+    (["EK1100"], "EC1100", "direkt",
+     "Koppler der neuen Generation: Push-in statt Federkraft, RJ45 gewinkelt (Kabel direkt in den Kabelkanal, kein großer "
+     "Biegeradius). E-Bus max. 2 A und Powerkontakte 24 V DC/10 A wie bisher; mehr E-Bus-Strom über ED9410. "
+     "Breite 40 mm – Platz im Aufbau prüfen. Läuft mit ED- und EL-Klemmen."),
+    (["EK1100-0008"], "EC1100", "alternativ", "EC1100 hat RJ45-Buchsen (gewinkelt) statt M8 – Netzwerkkabel anpassen."),
+    (["EK1101"], "EC1101", "direkt",
+     "Koppler mit ID-Schaltern (Hot Connect / Gruppenadressierung), Push-in, RJ45 gewinkelt. "
+     "Laut Beckhoff-Pressemitteilung vom 24.11.2026 neu vorgestellt – Lieferstatus prüfen."),
+    (["EK1110"], "EC1110", "direkt", "EtherCAT-Verlängerung am Segmentende, Push-in-Generation mit RJ45 gewinkelt."),
+    (["EK1122", "EK1122-0008", "EK1121-0010", "EK1521", "EK1521-0010", "EK1561", "EK1501", "EK1501-0010"], None, "keins",
+     "Kein Pendant in der EC-Serie gefunden. EK-Typ beibehalten – er funktioniert mit ED- und EL-Klemmen."),
 ]
 
 
@@ -222,7 +238,7 @@ def main():
     mapping = {"stand": STAND, "quelle": OVERVIEW, "eintraege": entries}
     (root / "ed-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (root / "mapping.json").write_text(json.dumps(mapping, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(CATALOG)} ED-Typen, {len(seen)} EL-Typen in {len(entries)} Regeln")
+    print(f"{len(CATALOG)} ED-/EC-Typen, {len(seen)} bisherige Typen (EL/EK) in {len(entries)} Regeln")
 
 
 if __name__ == "__main__":

@@ -367,6 +367,24 @@
    "beschreibung": "E-Bus-Netzteilklemme 2 A mit Diagnose, Push-in",
    "status": "angekündigt (ca. Q4/2026)",
    "quelle": "https://www.beckhoff.com/ed9410"
+  },
+  {
+   "typ": "EC1100",
+   "beschreibung": "EtherCAT-Koppler, 2 × RJ45 gewinkelt, Push-in, E-Bus max. 2 A, Powerkontakte 24 V DC/10 A",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ec1100"
+  },
+  {
+   "typ": "EC1101",
+   "beschreibung": "EtherCAT-Koppler mit ID-Schaltern, 2 × RJ45 gewinkelt, Push-in",
+   "status": "angekündigt (SPS 2026)",
+   "quelle": "https://www.beckhoff.com/ec1101"
+  },
+  {
+   "typ": "EC1110",
+   "beschreibung": "EtherCAT-Verlängerung (Endklemme), 1 × RJ45 gewinkelt, Push-in",
+   "status": "lieferbar",
+   "quelle": "https://www.beckhoff.com/ec1110"
   }
  ]
 }
